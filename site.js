@@ -231,7 +231,7 @@ document.getElementById('searchInput').addEventListener('input', (e) => {
 });
 
 /* ================= SHOPPING LIST ================= */
-// "10 bags cement", "nails 2kg", "- foam x3" → product + quantity, matched against today's list.
+// "10 m velvet", "nails 2kg", "- foam x3" → product + quantity, matched against today's list.
 const LIST_NOISE = /\b(pcs?|pieces?|kgs?|bags?|m|mtrs?|metres?|meters?|rolls?|sheets?|litres?|ltrs?|pairs?|box(es)?|sets?|of|x|na|and)\b/g;
 function parseList(text){
   return text.split(/\n|,|;/).map(line => line.replace(/^[\s\-*•\d]+[.)]\s+/, '').trim()).filter(Boolean).slice(0, 40).map(line => {
