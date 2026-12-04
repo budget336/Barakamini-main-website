@@ -7,7 +7,7 @@ window.SW_DICT = {
   // navigation and page text
   'Our Work': 'Kazi Yetu', 'Branches': 'Matawi', 'Track order': 'Fuatilia oda', 'Prices': 'Bei', 'Instant quote': 'Makadirio ya papo hapo',
   "Kabarnet's Interior & Upholstery House": 'Duka la mapambo na ufundi wa viti, Kabarnet',
-  'Transforming Baringo interiors,': 'Tunapamba nyumba za Baringo,', 'one': 'kwa',
+  'Transforming Baringo interiors,': 'Tunapamba nyumba za Baringo,', 'one': 'kwa', 'with': 'kwa',
   'Mattresses.': 'Magodoro.', 'Fabrics.': 'Vitambaa.', 'Foam.': 'Foam.', 'Hardware.': 'Vifaa.',
   'hero-lead': 'Magodoro, vitambaa vya viti, foam sheets, mito, vifaa vya sofa na vifaa vya ujenzi — Baraka West Mini Hardware inawahudumia wenye nyumba, mafundi cherehani na maseremala kote Baringo kwa bidhaa imara.',
   "See today's prices": 'Angalia bei za leo', 'Get a sofa quote': 'Pata bei ya sofa', 'Find Our Branches': 'Tafuta matawi yetu',
